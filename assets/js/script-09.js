@@ -1,0 +1,1 @@
+function openInterviewHome(){launchLesson(0,0);state.iv=true;IV.tab='q';IV.show=false;buildNav();renderInterview();window.scrollTo(0,0)}

@@ -1,0 +1,1 @@
+.recap-play{margin-top:10px;width:100%;padding:10px 14px;border:1px solid #0d9488;border-radius:9px;background:#f0fdfa;color:#0f766e;font:500 14px Inter,sans-serif;cursor:pointer}.recap-play[aria-pressed=true]{background:#0f766e;color:white}body.recap-paused .stage *{animation-play-state:paused!important}
