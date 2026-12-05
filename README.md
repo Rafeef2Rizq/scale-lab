@@ -1,6 +1,7 @@
 # Scale Lab
 
-An interactive system design learning platform. Includes 26 lessons, a 48-question bank and eight mock interview scenarios.
+An interactive system design learning platform. 
+Demo : https://scale-lab-seven.vercel.app/
 
 ## Run locally
 
